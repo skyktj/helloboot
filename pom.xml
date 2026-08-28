@@ -18,7 +18,7 @@
 	<properties>
 		<java.version>1.8</java.version>
 		<swagger.version>3.0.0-SNAPSHOT</swagger.version>
-		<mariadb.version>2.4.0</mariadb.version>
+		<mariadb.version>2.7.14</mariadb.version>
 	</properties>
 
 	<repositories>
